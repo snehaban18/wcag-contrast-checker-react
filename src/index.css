@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+#contrast-ratio {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.compliance-result {
+  font-size: 1.2em; /* Increase font size for pass/fail */
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.compliance-result.pass {
+  color: #28a745; /* Green for pass */
+  background-color: #e9f5ec;
+}
+
+.compliance-result.fail {
+  color: #dc3545; /* Red for fail */
+  background-color: #fbe9ea;
+}
+
+/* Custom styles that can't be easily replaced with Tailwind */
+.color-picker input[type="color"] {
+  cursor: pointer;
+}
+
+/* Custom color classes for pass/fail */
+.pass {
+  color: green;
+}
+
+.fail {
+  color: red;
+}
+
+h3 {
+  width: 36%;
+}
+
+h3 + div {
+  flex: 1 1 auto
+}
